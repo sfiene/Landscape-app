@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #0f172a;
+  color: #f1f5f9;
+}
+
+.canvas-pan-cursor {
+  cursor: grab;
+}
+
+.canvas-pan-cursor:active {
+  cursor: grabbing;
+}
+
+.drawing-cursor {
+  cursor: crosshair;
+}
+
+/* Constraint overlay patterns */
+.constraint-hatch {
+  background-image: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 4px,
+    rgba(234, 179, 8, 0.3) 4px,
+    rgba(234, 179, 8, 0.3) 6px
+  );
+}
+
+/* Phase dim overlay */
+.zone-dimmed {
+  opacity: 0.15;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1e293b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
